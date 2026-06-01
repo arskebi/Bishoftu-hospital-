@@ -1,0 +1,6 @@
+{
+  "name": "Bishoftu Hospital",
+  "description": "Professional medical website and patient portal for Bishoftu Hospital, providing complete patient care in Bishoftu, East Shewa, Oromia, Ethiopia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
